@@ -1,0 +1,163 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header,section,footer{
+    background-color: 	#9ab39e;
+
+}
+body{
+    background-color: 	#d3eec3;
+}
+
+header{
+    background-color: rgba(255, 252, 204, 0.8);
+    height: 80px;
+    width: 100%;
+    position: fixed;
+}
+h1{
+    color: #bebebe;
+    position:absolute;
+    left: 130px;
+    top: 0;
+    line-height: 80px;
+    background-image: url(image/jeongjeong.svg);
+    background-size: cover;
+    background-position: center;
+    width: 130px;
+    text-indent: -999999999px;
+}
+
+header ul{
+    position: absolute;
+    right: 5vw;
+    top: 0;
+    line-height: 90pt;
+}
+
+header li{
+    display: inline;
+    margin-right: 4vw;
+}
+
+header a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+header a:hover{
+    color: rgb(243, 162, 216);
+    text-decoration: underline;
+}
+
+.new{
+    background-color: #f5e3b8;
+    color: #979e6dbb;
+    height: 95vh;
+    background-image: url(image/104.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.new h2{
+    font-size: 65px;
+    margin-top: 65px;
+}
+
+.new p{
+    color: #4c5f40;
+    font-size:35px ;
+    margin:35px 0 ;
+}
+
+.new a{
+    color: #4c5f40;
+    text-decoration: none;
+    border:1px solid #979e6dbb;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.slogan{
+    background-color: #4c5f40;
+    color: #9ab39e;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    line-height: 1.8em;
+}
+
+footer{
+    background-color: #4c5f40;
+    color: #9ab39e;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.idol{
+    display: flex;
+}
+
+idol img{
+    width: 50%;
+}
+
+.han
+{
+   width: 70%; 
+   background-color: #edeea3;
+   flex-direction: column;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.han h2{
+font-size: 40px;
+margin-bottom: 30px;
+}
+
+.han{
+    text-align: center;
+    line-height: 3em;
+}
+
+.dramas{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f4f5b4;
+    align-items: center;
+    padding: 100px 180px 80px;
+}
+
+.dramas div{
+    width: 300px;
+    text-align: center;
+}
+
+.dramas img{
+width: 100%;
+border-radius: 10px;
+}
+
+.dramas h3{
+    font-size: 25px;
+    margin: 10px 0px;
+}
+
+.dramas p{
+    font-size: 15px;
+    line-height: 1.6em;
+}
